@@ -1,1 +1,1 @@
-![System Architecture](MedSup.png)
+![System Architecture](MedSup.drawio.png)
